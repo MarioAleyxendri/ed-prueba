@@ -53,19 +53,11 @@ textarea:focus {
 
 .menu {
   display: flex;
-  gap: 0.75rem;
-  margin: 0;
-  padding: 0;
   list-style: none;
 }
 
 .menu a {
   display: block;
-  padding: 0.5rem 1rem;
-  border: 1px solid #3A4A72;
-  border-radius: 0.4rem;
-  color: white;
-  text-decoration: none;
 }
 
 .menu a:hover,
@@ -74,7 +66,6 @@ textarea:focus {
   color: #1B2A4A;
 }
 
-/* ---------- Botones ---------- */
 .boton {
   display: inline-block;
   padding: 0.7rem 1.5rem;
@@ -108,7 +99,6 @@ textarea:focus {
   color: #1C8C99;
 }
 
-/* ---------- Portada ---------- */
 .portada {
   padding: 6rem 1.5rem;
   background: #1B2A4A url("../img/portada.jpg") center / cover no-repeat;
@@ -132,7 +122,6 @@ textarea:focus {
   font-size: 1.25rem;
 }
 
-/* ---------- Salas ---------- */
 #salas {
   max-width: 1200px;
   margin: 0 auto;
@@ -200,7 +189,6 @@ textarea:focus {
   color: #1C8C99;
 }
 
-/* ---------- Reservas ---------- */
 .contenido {
   max-width: 960px;
   margin: 0 auto;
@@ -246,7 +234,6 @@ textarea:focus {
   font-size: 0.9rem;
 }
 
-/* ---------- Formulario ---------- */
 .grupos {
   display: flex;
   gap: 1.5rem;
@@ -323,7 +310,6 @@ textarea {
   gap: 0.75rem;
 }
 
-/* ---------- Pie ---------- */
 .pie {
   display: flex;
   justify-content: space-between;
