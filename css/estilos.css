@@ -1,0 +1,472 @@
+/* =========================================================
+   La Cripta · Escape Room · Hoja de estilos común
+   Mini proyecto UD2 · LMSGI · DAW
+   Autor/a: Nombre Apellido · Fecha: 01/12/2026
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lato:wght@400;700&display=swap");
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #F4F1EA;
+  color: #20293A;
+  font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 1rem;
+  color: #1B2A4A;
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.75rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.3rem; }
+
+a {
+  color: #166F79;
+}
+
+a:hover {
+  color: #0F4F57;
+  text-decoration: none;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #E8A33D;
+  outline-offset: 2px;
+}
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 2rem;
+  background: #1B2A4A;
+}
+
+.logo {
+  display: block;
+}
+
+.logo img {
+  display: block;
+  width: 180px;
+  height: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu > li {
+  margin: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid #3A4A72;
+  border-radius: 0.4rem;
+  color: #fff;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a.activo {
+  background: #3FD9C4;
+  border-color: #3FD9C4;
+  color: #1B2A4A;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #1C8C99;
+  border-radius: 0.4rem;
+  background: #1C8C99;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background: #166F79;
+  border-color: #166F79;
+  color: #fff;
+}
+
+.boton-grande {
+  font-size: 1.15rem;
+  padding: 0.85rem 2rem;
+}
+
+.boton-secundario {
+  background: transparent;
+  color: #1C8C99;
+}
+
+.portada {
+  padding: 7rem 1.5rem;
+  background: #1B2A4A url("../img/portada.jpg") center / cover no-repeat;
+  text-align: center;
+}
+
+.portada h1,
+.portada p {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 1.25rem;
+  padding: 0.5rem 1.5rem;
+  background: rgba(17, 28, 51, 0.6);
+  color: #fff;
+}
+
+.portada h1 {
+  font-size: 4rem;
+}
+
+.portada p {
+  margin-bottom: 2rem;
+  font-size: 1.25rem;
+}
+
+#salas {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+}
+
+#salas h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 18rem;
+  padding: 0 0 1.5rem;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #D8D2C4;
+  border-radius: 0.75rem;
+}
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.tarjeta h3,
+.tarjeta p,
+.tarjeta .datos {
+  padding: 0 1.25rem;
+}
+
+.tarjeta p {
+  margin: 0 0 1rem;
+}
+
+.dificultad {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.dificultad.dificil { background: #B3261E; }
+.dificultad.media   { background: #9A5B00; }
+.dificultad.facil   { background: #2E7D32; }
+
+.dificultad + h3 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.datos {
+  margin: 0 0 1.25rem;
+  list-style: none;
+  color: #4A5568;
+  font-size: 0.95rem;
+}
+
+.datos li::before {
+  content: "▪";
+  margin-right: 0.5rem;
+  color: #1C8C99;
+}
+
+.tarjeta .boton {
+  align-self: flex-start;
+  margin: auto 1.25rem 0;
+}
+
+/* ---------- 6. Reservas ---------- */
+.contenido {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3.5rem;
+}
+
+.intro {
+  margin: 0 0 2rem;
+  font-size: 1.1rem;
+}
+
+.tarifas {
+  margin-bottom: 3rem;
+}
+
+/* Tabla de tarifas */
+.tarifas table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #D8D2C4;
+}
+
+.tarifas caption {
+  padding-bottom: 0.5rem;
+  font-style: italic;
+  text-align: left;
+}
+
+.tarifas th,
+.tarifas td {
+  padding: 0.65rem 1rem;
+  border: 1px solid #D8D2C4;
+  text-align: center;
+}
+
+.tarifas thead th {
+  background: #1B2A4A;
+  color: #fff;
+  border-color: #3A4A72;
+}
+
+.tarifas tbody th {
+  text-align: left;
+}
+
+.tarifas tbody tr:nth-child(even) {
+  background: #F4F1EA;
+}
+
+.tarifas tbody tr:hover {
+  background: #E5F3F4;
+}
+
+.tarifas tfoot td {
+  color: #4A5568;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+/* ---------- 7. Formulario ---------- */
+.reserva form {
+  margin: 0;
+}
+
+.grupos {
+  display: flex;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 1.5rem 0.5rem;
+  background: #fff;
+  border: 1px solid #D8D2C4;
+  border-radius: 0.75rem;
+}
+
+.grupos > fieldset {
+  flex: 1;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: #166F79;
+  font-weight: 700;
+}
+
+fieldset p {
+  margin: 0 0 1rem;
+}
+
+label {
+  font-weight: 700;
+}
+
+label:hover {
+  color: #166F79;
+}
+
+fieldset p label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #9AA8BA;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #20293A;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.fila-campos {
+  display: flex;
+  gap: 1rem;
+}
+
+.fila-campos p {
+  flex: 1;
+}
+
+.opciones {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.opciones legend {
+  padding: 0;
+  margin-bottom: 0.25rem;
+  color: #20293A;
+}
+
+.opciones label,
+.casilla label {
+  display: inline;
+  margin: 0 1rem 0 0.25rem;
+}
+
+.opciones input,
+.casilla input {
+  margin: 0;
+}
+
+.casilla input {
+  margin-right: 0.25rem;
+}
+
+.casilla label {
+  margin-left: 0;
+}
+
+.acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.acciones .casilla {
+  margin: 0;
+}
+
+.botones {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem 2rem;
+  background: #111C33;
+  color: #E7ECF3;
+}
+
+.pie address {
+  font-style: normal;
+}
+
+.pie p {
+  margin: 0;
+  text-align: right;
+}
+
+.pie a {
+  color: #3FD9C4;
+}
+
+.pie a:hover {
+  color: #fff;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Mini proyecto UD2 · La Cripta · HTML de partida: NO MODIFICAR ESTE FICHERO -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Cripta Escape Room: tres salas para escapar en 60 minutos en Huesca.">
+  <title>La Cripta · Escape Room en Huesca</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo"><img src="img/logo.svg" alt="La Cripta, inicio" width="220" height="56"></a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="index.html#salas">Salas</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada">
+      <h1>La Cripta</h1>
+      <p>60 minutos para escapar. ¿Te atreves?</p>
+      <a href="reservas.html" class="boton boton-grande">Reserva tu sala</a>
+    </section>
+
+    <section id="salas" class="salas">
+      <h2>Nuestras salas</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <img src="img/sala-cripta.jpg" alt="Pasadizo de piedra iluminado con antorchas de la sala La Cripta" width="800" height="500">
+          <span class="dificultad dificil">Difícil</span>
+          <h3>La Cripta</h3>
+          <p>Un arqueólogo desapareció en la cripta de la catedral. Seguid sus pistas antes de que la puerta se cierre para siempre.</p>
+          <ul class="datos">
+            <li>2 a 6 jugadores</li>
+            <li>60 minutos</li>
+            <li>Mayores de 16 años</li>
+          </ul>
+          <a href="reservas.html" class="boton">Reservar</a>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/sala-laboratorio.jpg" alt="Laboratorio con frascos y probetas de la sala El Laboratorio" width="800" height="500">
+          <span class="dificultad media">Media</span>
+          <h3>El Laboratorio</h3>
+          <p>Un experimento ha salido mal y el antídoto está escondido en algún lugar del laboratorio. Tenéis una hora para encontrarlo.</p>
+          <ul class="datos">
+            <li>2 a 5 jugadores</li>
+            <li>60 minutos</li>
+            <li>Mayores de 12 años</li>
+          </ul>
+          <a href="reservas.html" class="boton">Reservar</a>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/sala-biblioteca.jpg" alt="Estanterías antiguas llenas de libros de la sala La Biblioteca" width="800" height="500">
+          <span class="dificultad facil">Fácil</span>
+          <h3>La Biblioteca</h3>
+          <p>Un libro prohibido guarda el secreto de la vieja biblioteca. Ideal para familias y para vuestra primera partida.</p>
+          <ul class="datos">
+            <li>2 a 6 jugadores</li>
+            <li>45 minutos</li>
+            <li>Todas las edades</li>
+          </ul>
+          <a href="reservas.html" class="boton">Reservar</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <address>
+      <strong>La Cripta Escape Room</strong><br>
+      C/ Mayor, 12 · 22001 Huesca<br>
+      Teléfono: <a href="tel:+34974000000">974 000 000</a><br>
+      Correo: <a href="mailto:info@lacripta.example">info@lacripta.example</a>
+    </address>
+    <p>Horario: de martes a domingo, de 10:00 a 22:00<br>
+      <small>© 2026 La Cripta Escape Room</small></p>
+  </footer>
+
+</body>
+</html>

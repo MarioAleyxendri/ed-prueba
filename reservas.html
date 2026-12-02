@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- Mini proyecto UD2 · La Cripta · HTML de partida: NO MODIFICAR ESTE FICHERO -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tarifas y reserva de salas de La Cripta Escape Room.">
+  <title>Reservas · La Cripta Escape Room</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a href="index.html" class="logo"><img src="img/logo.svg" alt="La Cripta, inicio" width="220" height="56"></a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#salas">Salas</a></li>
+        <li><a href="reservas.html" class="activo">Reservas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Reservas</h1>
+    <p class="intro">Elige sala, día y hora. Te confirmaremos la reserva por correo en menos de 24 horas.</p>
+
+    <section class="tarifas">
+      <h2>Tarifas</h2>
+      <table>
+        <caption>Precio por persona según el número de jugadores</caption>
+        <thead>
+          <tr>
+            <th rowspan="2" scope="col">Sala</th>
+            <th colspan="3" scope="colgroup">Precio por persona</th>
+          </tr>
+          <tr>
+            <th scope="col">2–3 jugadores</th>
+            <th scope="col">4–5 jugadores</th>
+            <th scope="col">6 jugadores</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">La Cripta</th>
+            <td>22 €</td>
+            <td>18 €</td>
+            <td>16 €</td>
+          </tr>
+          <tr>
+            <th scope="row">El Laboratorio</th>
+            <td>20 €</td>
+            <td>17 €</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <th scope="row">La Biblioteca</th>
+            <td>18 €</td>
+            <td>15 €</td>
+            <td>13 €</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Precios con IVA incluido. De martes a jueves, 10 % de descuento.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section class="reserva">
+      <h2>Solicita tu reserva</h2>
+      <form action="#" method="post">
+        <div class="grupos">
+          <fieldset>
+            <legend>Tus datos</legend>
+            <p>
+              <label for="nombre">Nombre y apellidos</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+            </p>
+            <p>
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+            <p>
+              <label for="tel">Teléfono</label>
+              <input type="tel" id="tel" name="tel" pattern="[0-9]{9}" placeholder="9 cifras" title="Nueve cifras, sin espacios" autocomplete="tel">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tu reserva</legend>
+            <p>
+              <label for="sala">Sala</label>
+              <select id="sala" name="sala" required>
+                <option value="">Elige una sala</option>
+                <option value="cripta">La Cripta</option>
+                <option value="laboratorio">El Laboratorio</option>
+                <option value="biblioteca">La Biblioteca</option>
+              </select>
+            </p>
+            <div class="fila-campos">
+              <p>
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" name="fecha" min="2026-12-01" required>
+              </p>
+              <p>
+                <label for="hora">Hora</label>
+                <select id="hora" name="hora" required>
+                  <option value="">Elige una hora</option>
+                  <optgroup label="Mañana">
+                    <option value="10:00">10:00</option>
+                    <option value="12:00">12:00</option>
+                  </optgroup>
+                  <optgroup label="Tarde">
+                    <option value="16:00">16:00</option>
+                    <option value="18:00">18:00</option>
+                    <option value="20:00">20:00</option>
+                  </optgroup>
+                </select>
+              </p>
+            </div>
+            <p>
+              <label for="jugadores">Número de jugadores</label>
+              <input type="number" id="jugadores" name="jugadores" min="2" max="6" value="4" required>
+            </p>
+            <fieldset class="opciones">
+              <legend>Idioma de la partida</legend>
+              <input type="radio" id="es" name="idioma" value="es" checked>
+              <label for="es">Español</label>
+              <input type="radio" id="en" name="idioma" value="en">
+              <label for="en">Inglés</label>
+            </fieldset>
+            <p class="casilla">
+              <input type="checkbox" id="cumple" name="cumple" value="si">
+              <label for="cumple">Es una celebración de cumpleaños</label>
+            </p>
+            <p>
+              <label for="comentarios">Comentarios</label>
+              <textarea id="comentarios" name="comentarios" rows="3" maxlength="200" placeholder="Máximo 200 caracteres"></textarea>
+            </p>
+          </fieldset>
+        </div>
+
+        <div class="acciones">
+          <p class="casilla">
+            <input type="checkbox" id="condiciones" name="condiciones" value="si" required>
+            <label for="condiciones">Acepto las condiciones de reserva</label>
+          </p>
+          <div class="botones">
+            <input type="submit" value="Enviar reserva" class="boton">
+            <input type="reset" value="Borrar" class="boton boton-secundario">
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <address>
+      <strong>La Cripta Escape Room</strong><br>
+      C/ Mayor, 12 · 22001 Huesca<br>
+      Teléfono: <a href="tel:+34974000000">974 000 000</a><br>
+      Correo: <a href="mailto:info@lacripta.example">info@lacripta.example</a>
+    </address>
+    <p>Horario: de martes a domingo, de 10:00 a 22:00<br>
+      <small>© 2026 La Cripta Escape Room</small></p>
+  </footer>
+</body>
+</html>
