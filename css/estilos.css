@@ -336,3 +336,26 @@ textarea {
   display: flex;
   gap: 1rem;
 }
+
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem;
+  background-color: #111C33;
+  color: #dddddd;
+  border-top: 3px solid #E8A33D;
+}
+
+.pie a {
+  color: #E8A33D;
+}
+
+.pie p {
+  margin-bottom: 0;
+}
+
+footer address {
+  font-style: normal;
+}
